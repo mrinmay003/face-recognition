@@ -1,0 +1,123 @@
+{
+  "lfw": {
+    "with_preprocessing": {
+      "accuracy": 0.9824999999999999,
+      "accuracy_std": 0.005489889697333505,
+      "best_threshold": 0.314749999999972,
+      "auc": 0.9986752222222223,
+      "tar_at_far_1e-2": 0.9783333333333334,
+      "threshold_far_1e-2": 0.3288218246231079,
+      "tar_at_far_1e-3": 0.9546666666666667,
+      "threshold_far_1e-3": 0.39776013953781125
+    },
+    "without_preprocessing": {
+      "accuracy": 0.9876666666666667,
+      "accuracy_std": 0.005120763831912385,
+      "best_threshold": 0.31499999999997197,
+      "auc": 0.9989737777777778,
+      "tar_at_far_1e-2": 0.9843333333333333,
+      "threshold_far_1e-2": 0.31055815680122373,
+      "tar_at_far_1e-3": 0.9523333333333334,
+      "threshold_far_1e-3": 0.4083922968635559
+    }
+  },
+  "ablation": {
+    "clean": {
+      "with_preprocessing|test_pre=True": 0.9824999999999999,
+      "with_preprocessing|test_pre=False": 0.9823333333333333,
+      "without_preprocessing|test_pre=True": 0.9834999999999999,
+      "without_preprocessing|test_pre=False": 0.9876666666666667
+    },
+    "low_light": {
+      "with_preprocessing|test_pre=True": 0.9834999999999999,
+      "with_preprocessing|test_pre=False": 0.97,
+      "without_preprocessing|test_pre=True": 0.9770000000000001,
+      "without_preprocessing|test_pre=False": 0.9825000000000002
+    },
+    "over_exposed": {
+      "with_preprocessing|test_pre=True": 0.9745000000000001,
+      "with_preprocessing|test_pre=False": 0.9710000000000001,
+      "without_preprocessing|test_pre=True": 0.9696666666666667,
+      "without_preprocessing|test_pre=False": 0.9748333333333334
+    },
+    "side_light": {
+      "with_preprocessing|test_pre=True": 0.985,
+      "with_preprocessing|test_pre=False": 0.9810000000000001,
+      "without_preprocessing|test_pre=True": 0.9833333333333332,
+      "without_preprocessing|test_pre=False": 0.9866666666666666
+    },
+    "gaussian_noise": {
+      "with_preprocessing|test_pre=True": 0.9828333333333333,
+      "with_preprocessing|test_pre=False": 0.9780000000000001,
+      "without_preprocessing|test_pre=True": 0.9731666666666667,
+      "without_preprocessing|test_pre=False": 0.9823333333333334
+    },
+    "salt_pepper": {
+      "with_preprocessing|test_pre=True": 0.9824999999999999,
+      "with_preprocessing|test_pre=False": 0.9708333333333334,
+      "without_preprocessing|test_pre=True": 0.9804999999999998,
+      "without_preprocessing|test_pre=False": 0.9801666666666667
+    },
+    "low_light_noise": {
+      "with_preprocessing|test_pre=True": 0.9743333333333333,
+      "with_preprocessing|test_pre=False": 0.9516666666666668,
+      "without_preprocessing|test_pre=True": 0.9681666666666666,
+      "without_preprocessing|test_pre=False": 0.977
+    }
+  },
+  "open_set": {
+    "gallery_size": 100,
+    "enrol_images_per_person": 3,
+    "trials": 10,
+    "genuine_attempts": 7377,
+    "impostor_attempts": 20000,
+    "rank1_identification": 0.9959333062220415,
+    "eer": 0.02302229903754914,
+    "eer_threshold": 0.5025000000000001,
+    "deploy_threshold": 0.39776013953781125,
+    "far_at_deploy": 0.236,
+    "frr_at_deploy": 0.0066422665039989155
+  },
+  "timing_ms": {
+    "preprocess_face": 1.331750680001278,
+    "embedding_onnx_cpu": 15.296731599967947
+  },
+  "open_set_calibrated": {
+    "target_far_per_frame": 0.01,
+    "enrol_images_per_person": 3,
+    "trials": 10,
+    "threshold": 0.5375,
+    "previous_threshold_lfw_pairs": 0.39776013953781125,
+    "rank1_identification_100": 0.9959333062220415,
+    "gallery_5": {
+      "far": 0.0002,
+      "frr": 0.015873015873015928,
+      "far_at_previous": 0.01545,
+      "frr_at_previous": 0.0012210012210012167,
+      "genuine_attempts": 819,
+      "impostor_attempts": 20000
+    },
+    "gallery_20": {
+      "far": 0.0014,
+      "frr": 0.02564102564102566,
+      "far_at_previous": 0.0642,
+      "frr_at_previous": 0.005641025641025643,
+      "genuine_attempts": 1950,
+      "impostor_attempts": 20000
+    },
+    "gallery_100": {
+      "far": 0.00955,
+      "frr": 0.03510912294970858,
+      "far_at_previous": 0.2383,
+      "frr_at_previous": 0.006642266503998906,
+      "genuine_attempts": 7377,
+      "impostor_attempts": 20000
+    }
+  },
+  "lfw_local_onnx_check": {
+    "accuracy": 0.9828333333333333,
+    "accuracy_std": 0.005002777006601198,
+    "tar_at_far_1e-3": 0.9526666666666667,
+    "threshold_far_1e-3": 0.4006013870239258
+  }
+}

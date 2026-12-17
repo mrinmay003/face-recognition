@@ -1,0 +1,7 @@
+# live access-control system
+opencv-python>=4.8      # YuNet detector (cv2.FaceDetectorYN), image processing, GUI
+numpy>=1.24
+onnxruntime>=1.16       # runs the trained recognition model (falls back to OpenCV DNN if missing)
+
+# training / evaluation (runs on Kaggle; only needed locally for the smoke test)
+# torch, torchvision, matplotlib, kaggle

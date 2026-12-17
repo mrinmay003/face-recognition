@@ -1,0 +1,186 @@
+run=runs/without_preprocessing preprocess=False device=cuda Tesla T4
+train: 202599 faces / 10177 identities | LFW pairs: 6000
+ep 01 it    0/791 loss 25.696 acc 0.000 lr 0.0001 m 0.20 34 img/s ETA 1996 min
+ep 01 it  100/791 loss 27.022 acc 0.000 lr 0.0064 m 0.24 530 img/s ETA 126 min
+ep 01 it  200/791 loss 28.045 acc 0.000 lr 0.0128 m 0.28 560 img/s ETA 119 min
+ep 01 it  300/791 loss 28.731 acc 0.000 lr 0.0191 m 0.31 573 img/s ETA 116 min
+ep 01 it  400/791 loss 29.518 acc 0.001 lr 0.0254 m 0.35 580 img/s ETA 114 min
+ep 01 it  500/791 loss 30.416 acc 0.002 lr 0.0317 m 0.39 580 img/s ETA 113 min
+ep 01 it  600/791 loss 31.341 acc 0.005 lr 0.0381 m 0.43 581 img/s ETA 112 min
+ep 01 it  700/791 loss 32.253 acc 0.009 lr 0.0444 m 0.47 582 img/s ETA 111 min
+== epoch 1: loss 33.058 train_acc 0.014 LFW acc 88.60% AUC 0.9544 TAR@FAR1e-3 32.0% (6.4 min)
+ep 02 it    0/791 loss 38.935 acc 0.113 lr 0.0500 m 0.50 566 img/s ETA 113 min
+ep 02 it  100/791 loss 38.882 acc 0.110 lr 0.0500 m 0.50 673 img/s ETA 95 min
+ep 02 it  200/791 loss 38.452 acc 0.135 lr 0.0500 m 0.50 620 img/s ETA 102 min
+ep 02 it  300/791 loss 37.963 acc 0.162 lr 0.0500 m 0.50 608 img/s ETA 103 min
+ep 02 it  400/791 loss 37.440 acc 0.193 lr 0.0499 m 0.50 604 img/s ETA 103 min
+ep 02 it  500/791 loss 36.927 acc 0.224 lr 0.0499 m 0.50 599 img/s ETA 104 min
+ep 02 it  600/791 loss 36.376 acc 0.257 lr 0.0498 m 0.50 598 img/s ETA 103 min
+ep 02 it  700/791 loss 35.805 acc 0.288 lr 0.0497 m 0.50 596 img/s ETA 102 min
+== epoch 2: loss 35.304 train_acc 0.314 LFW acc 94.58% AUC 0.9886 TAR@FAR1e-3 58.8% (6.1 min)
+ep 03 it    0/791 loss 27.721 acc 0.707 lr 0.0497 m 0.50 530 img/s ETA 115 min
+ep 03 it  100/791 loss 28.495 acc 0.643 lr 0.0496 m 0.50 918 img/s ETA 66 min
+ep 03 it  200/791 loss 28.273 acc 0.646 lr 0.0495 m 0.50 720 img/s ETA 83 min
+ep 03 it  300/791 loss 28.025 acc 0.651 lr 0.0494 m 0.50 667 img/s ETA 89 min
+ep 03 it  400/791 loss 27.784 acc 0.657 lr 0.0492 m 0.50 643 img/s ETA 92 min
+ep 03 it  500/791 loss 27.519 acc 0.663 lr 0.0491 m 0.50 628 img/s ETA 93 min
+ep 03 it  600/791 loss 27.262 acc 0.670 lr 0.0489 m 0.50 618 img/s ETA 94 min
+ep 03 it  700/791 loss 26.996 acc 0.677 lr 0.0488 m 0.50 613 img/s ETA 94 min
+== epoch 3: loss 26.758 train_acc 0.683 LFW acc 95.73% AUC 0.9931 TAR@FAR1e-3 81.0% (6.0 min)
+ep 04 it    0/791 loss 21.724 acc 0.836 lr 0.0486 m 0.50 557 img/s ETA 103 min
+ep 04 it  100/791 loss 22.377 acc 0.803 lr 0.0485 m 0.50 947 img/s ETA 60 min
+ep 04 it  200/791 loss 22.534 acc 0.798 lr 0.0483 m 0.50 849 img/s ETA 67 min
+ep 04 it  300/791 loss 22.608 acc 0.794 lr 0.0481 m 0.50 739 img/s ETA 76 min
+ep 04 it  400/791 loss 22.594 acc 0.793 lr 0.0479 m 0.50 695 img/s ETA 80 min
+ep 04 it  500/791 loss 22.558 acc 0.792 lr 0.0477 m 0.50 672 img/s ETA 82 min
+ep 04 it  600/791 loss 22.517 acc 0.792 lr 0.0474 m 0.50 653 img/s ETA 84 min
+ep 04 it  700/791 loss 22.440 acc 0.792 lr 0.0472 m 0.50 642 img/s ETA 85 min
+== epoch 4: loss 22.400 train_acc 0.792 LFW acc 96.75% AUC 0.9966 TAR@FAR1e-3 87.5% (5.8 min)
+ep 05 it    0/791 loss 19.616 acc 0.852 lr 0.0470 m 0.50 374 img/s ETA 144 min
+ep 05 it  100/791 loss 19.620 acc 0.852 lr 0.0467 m 0.50 848 img/s ETA 63 min
+ep 05 it  200/791 loss 19.828 acc 0.848 lr 0.0465 m 0.50 947 img/s ETA 56 min
+ep 05 it  300/791 loss 19.982 acc 0.844 lr 0.0462 m 0.50 838 img/s ETA 63 min
+ep 05 it  400/791 loss 20.090 acc 0.841 lr 0.0459 m 0.50 761 img/s ETA 69 min
+ep 05 it  500/791 loss 20.149 acc 0.838 lr 0.0456 m 0.50 716 img/s ETA 72 min
+ep 05 it  600/791 loss 20.190 acc 0.836 lr 0.0453 m 0.50 694 img/s ETA 74 min
+ep 05 it  700/791 loss 20.207 acc 0.836 lr 0.0450 m 0.50 676 img/s ETA 75 min
+== epoch 5: loss 20.205 train_acc 0.836 LFW acc 97.28% AUC 0.9966 TAR@FAR1e-3 83.7% (5.5 min)
+ep 06 it    0/791 loss 17.497 acc 0.887 lr 0.0447 m 0.50 378 img/s ETA 134 min
+ep 06 it  100/791 loss 18.101 acc 0.872 lr 0.0444 m 0.50 574 img/s ETA 87 min
+ep 06 it  200/791 loss 18.293 acc 0.869 lr 0.0441 m 0.50 711 img/s ETA 70 min
+ep 06 it  300/791 loss 18.485 acc 0.864 lr 0.0437 m 0.50 802 img/s ETA 62 min
+ep 06 it  400/791 loss 18.609 acc 0.862 lr 0.0434 m 0.50 785 img/s ETA 62 min
+ep 06 it  500/791 loss 18.684 acc 0.860 lr 0.0430 m 0.50 736 img/s ETA 66 min
+ep 06 it  600/791 loss 18.730 acc 0.859 lr 0.0426 m 0.50 706 img/s ETA 68 min
+ep 06 it  700/791 loss 18.779 acc 0.858 lr 0.0423 m 0.50 688 img/s ETA 69 min
+== epoch 6: loss 18.808 train_acc 0.857 LFW acc 97.75% AUC 0.9971 TAR@FAR1e-3 88.8% (5.5 min)
+ep 07 it    0/791 loss 16.887 acc 0.926 lr 0.0419 m 0.50 426 img/s ETA 111 min
+ep 07 it  100/791 loss 16.802 acc 0.894 lr 0.0415 m 0.50 596 img/s ETA 79 min
+ep 07 it  200/791 loss 17.131 acc 0.886 lr 0.0411 m 0.50 595 img/s ETA 78 min
+ep 07 it  300/791 loss 17.313 acc 0.882 lr 0.0407 m 0.50 674 img/s ETA 68 min
+ep 07 it  400/791 loss 17.432 acc 0.880 lr 0.0403 m 0.50 743 img/s ETA 61 min
+ep 07 it  500/791 loss 17.536 acc 0.878 lr 0.0399 m 0.50 733 img/s ETA 62 min
+ep 07 it  600/791 loss 17.586 acc 0.877 lr 0.0395 m 0.50 702 img/s ETA 64 min
+ep 07 it  700/791 loss 17.633 acc 0.876 lr 0.0391 m 0.50 682 img/s ETA 65 min
+== epoch 7: loss 17.664 train_acc 0.875 LFW acc 97.68% AUC 0.9974 TAR@FAR1e-3 90.5% (5.5 min)
+ep 08 it    0/791 loss 14.984 acc 0.910 lr 0.0387 m 0.50 376 img/s ETA 117 min
+ep 08 it  100/791 loss 15.939 acc 0.899 lr 0.0382 m 0.50 595 img/s ETA 73 min
+ep 08 it  200/791 loss 16.115 acc 0.898 lr 0.0378 m 0.50 593 img/s ETA 73 min
+ep 08 it  300/791 loss 16.286 acc 0.895 lr 0.0373 m 0.50 592 img/s ETA 72 min
+ep 08 it  400/791 loss 16.408 acc 0.893 lr 0.0369 m 0.50 653 img/s ETA 65 min
+ep 08 it  500/791 loss 16.494 acc 0.892 lr 0.0364 m 0.50 702 img/s ETA 59 min
+ep 08 it  600/791 loss 16.564 acc 0.890 lr 0.0359 m 0.50 693 img/s ETA 60 min
+ep 08 it  700/791 loss 16.620 acc 0.889 lr 0.0355 m 0.50 677 img/s ETA 60 min
+== epoch 8: loss 16.650 train_acc 0.888 LFW acc 98.25% AUC 0.9982 TAR@FAR1e-3 88.9% (5.5 min)
+ep 09 it    0/791 loss 14.659 acc 0.902 lr 0.0350 m 0.50 364 img/s ETA 111 min
+ep 09 it  100/791 loss 15.002 acc 0.909 lr 0.0346 m 0.50 587 img/s ETA 68 min
+ep 09 it  200/791 loss 15.176 acc 0.908 lr 0.0341 m 0.50 587 img/s ETA 67 min
+ep 09 it  300/791 loss 15.375 acc 0.906 lr 0.0336 m 0.50 586 img/s ETA 67 min
+ep 09 it  400/791 loss 15.473 acc 0.904 lr 0.0331 m 0.50 593 img/s ETA 65 min
+ep 09 it  500/791 loss 15.570 acc 0.902 lr 0.0326 m 0.50 654 img/s ETA 59 min
+ep 09 it  600/791 loss 15.634 acc 0.901 lr 0.0321 m 0.50 698 img/s ETA 54 min
+ep 09 it  700/791 loss 15.658 acc 0.900 lr 0.0316 m 0.50 692 img/s ETA 54 min
+== epoch 9: loss 15.700 train_acc 0.899 LFW acc 98.25% AUC 0.9981 TAR@FAR1e-3 90.4% (5.4 min)
+ep 10 it    0/791 loss 13.680 acc 0.934 lr 0.0311 m 0.50 368 img/s ETA 101 min
+ep 10 it  100/791 loss 13.987 acc 0.923 lr 0.0306 m 0.50 582 img/s ETA 63 min
+ep 10 it  200/791 loss 14.210 acc 0.918 lr 0.0301 m 0.50 588 img/s ETA 62 min
+ep 10 it  300/791 loss 14.320 acc 0.917 lr 0.0296 m 0.50 595 img/s ETA 60 min
+ep 10 it  400/791 loss 14.442 acc 0.914 lr 0.0291 m 0.50 594 img/s ETA 60 min
+ep 10 it  500/791 loss 14.531 acc 0.913 lr 0.0286 m 0.50 596 img/s ETA 59 min
+ep 10 it  600/791 loss 14.606 acc 0.912 lr 0.0281 m 0.50 644 img/s ETA 54 min
+ep 10 it  700/791 loss 14.679 acc 0.911 lr 0.0275 m 0.50 679 img/s ETA 50 min
+== epoch 10: loss 14.697 train_acc 0.910 LFW acc 98.20% AUC 0.9987 TAR@FAR1e-3 94.9% (5.5 min)
+ep 11 it    0/791 loss 12.376 acc 0.930 lr 0.0271 m 0.50 372 img/s ETA 91 min
+ep 11 it  100/791 loss 13.128 acc 0.926 lr 0.0265 m 0.50 612 img/s ETA 54 min
+ep 11 it  200/791 loss 13.300 acc 0.924 lr 0.0260 m 0.50 607 img/s ETA 54 min
+ep 11 it  300/791 loss 13.423 acc 0.923 lr 0.0255 m 0.50 606 img/s ETA 54 min
+ep 11 it  400/791 loss 13.506 acc 0.922 lr 0.0250 m 0.50 605 img/s ETA 53 min
+ep 11 it  500/791 loss 13.609 acc 0.920 lr 0.0244 m 0.50 604 img/s ETA 52 min
+ep 11 it  600/791 loss 13.659 acc 0.920 lr 0.0239 m 0.50 607 img/s ETA 51 min
+ep 11 it  700/791 loss 13.694 acc 0.920 lr 0.0234 m 0.50 647 img/s ETA 48 min
+== epoch 11: loss 13.729 train_acc 0.919 LFW acc 98.33% AUC 0.9986 TAR@FAR1e-3 90.9% (5.4 min)
+ep 12 it    0/791 loss 12.454 acc 0.945 lr 0.0229 m 0.50 398 img/s ETA 76 min
+ep 12 it  100/791 loss 12.144 acc 0.938 lr 0.0224 m 0.50 583 img/s ETA 51 min
+ep 12 it  200/791 loss 12.336 acc 0.934 lr 0.0219 m 0.50 593 img/s ETA 50 min
+ep 12 it  300/791 loss 12.420 acc 0.933 lr 0.0214 m 0.50 595 img/s ETA 49 min
+ep 12 it  400/791 loss 12.516 acc 0.932 lr 0.0209 m 0.50 594 img/s ETA 48 min
+ep 12 it  500/791 loss 12.600 acc 0.930 lr 0.0203 m 0.50 594 img/s ETA 48 min
+ep 12 it  600/791 loss 12.638 acc 0.929 lr 0.0198 m 0.50 592 img/s ETA 47 min
+ep 12 it  700/791 loss 12.681 acc 0.928 lr 0.0193 m 0.50 602 img/s ETA 46 min
+== epoch 12: loss 12.699 train_acc 0.928 LFW acc 98.28% AUC 0.9984 TAR@FAR1e-3 92.9% (5.8 min)
+ep 13 it    0/791 loss 11.409 acc 0.930 lr 0.0189 m 0.50 334 img/s ETA 81 min
+ep 13 it  100/791 loss 11.204 acc 0.941 lr 0.0184 m 0.50 581 img/s ETA 46 min
+ep 13 it  200/791 loss 11.335 acc 0.941 lr 0.0179 m 0.50 591 img/s ETA 44 min
+ep 13 it  300/791 loss 11.420 acc 0.940 lr 0.0174 m 0.50 594 img/s ETA 43 min
+ep 13 it  400/791 loss 11.524 acc 0.939 lr 0.0169 m 0.50 596 img/s ETA 42 min
+ep 13 it  500/791 loss 11.572 acc 0.938 lr 0.0164 m 0.50 597 img/s ETA 42 min
+ep 13 it  600/791 loss 11.592 acc 0.937 lr 0.0159 m 0.50 598 img/s ETA 41 min
+ep 13 it  700/791 loss 11.600 acc 0.937 lr 0.0154 m 0.50 596 img/s ETA 40 min
+== epoch 13: loss 11.633 train_acc 0.936 LFW acc 98.30% AUC 0.9986 TAR@FAR1e-3 94.3% (5.9 min)
+ep 14 it    0/791 loss 9.142 acc 0.965 lr 0.0150 m 0.50 541 img/s ETA 44 min
+ep 14 it  100/791 loss 10.225 acc 0.947 lr 0.0145 m 0.50 671 img/s ETA 35 min
+ep 14 it  200/791 loss 10.369 acc 0.945 lr 0.0140 m 0.50 640 img/s ETA 36 min
+ep 14 it  300/791 loss 10.431 acc 0.945 lr 0.0135 m 0.50 629 img/s ETA 36 min
+ep 14 it  400/791 loss 10.458 acc 0.945 lr 0.0131 m 0.50 621 img/s ETA 35 min
+ep 14 it  500/791 loss 10.483 acc 0.944 lr 0.0126 m 0.50 616 img/s ETA 35 min
+ep 14 it  600/791 loss 10.498 acc 0.944 lr 0.0122 m 0.50 615 img/s ETA 34 min
+ep 14 it  700/791 loss 10.520 acc 0.944 lr 0.0117 m 0.50 613 img/s ETA 34 min
+== epoch 14: loss 10.537 train_acc 0.943 LFW acc 98.48% AUC 0.9986 TAR@FAR1e-3 94.6% (5.9 min)
+ep 15 it    0/791 loss 9.762 acc 0.941 lr 0.0113 m 0.50 565 img/s ETA 36 min
+ep 15 it  100/791 loss 9.260 acc 0.954 lr 0.0109 m 0.50 874 img/s ETA 23 min
+ep 15 it  200/791 loss 9.277 acc 0.953 lr 0.0105 m 0.50 700 img/s ETA 28 min
+ep 15 it  300/791 loss 9.316 acc 0.952 lr 0.0100 m 0.50 666 img/s ETA 28 min
+ep 15 it  400/791 loss 9.368 acc 0.951 lr 0.0096 m 0.50 649 img/s ETA 29 min
+ep 15 it  500/791 loss 9.379 acc 0.951 lr 0.0092 m 0.50 638 img/s ETA 28 min
+ep 15 it  600/791 loss 9.417 acc 0.950 lr 0.0088 m 0.50 633 img/s ETA 28 min
+ep 15 it  700/791 loss 9.443 acc 0.950 lr 0.0084 m 0.50 628 img/s ETA 27 min
+== epoch 15: loss 9.443 train_acc 0.950 LFW acc 98.57% AUC 0.9989 TAR@FAR1e-3 93.4% (5.9 min)
+ep 16 it    0/791 loss 8.489 acc 0.949 lr 0.0081 m 0.50 568 img/s ETA 30 min
+ep 16 it  100/791 loss 8.380 acc 0.956 lr 0.0077 m 0.50 1026 img/s ETA 16 min
+ep 16 it  200/791 loss 8.346 acc 0.956 lr 0.0073 m 0.50 871 img/s ETA 18 min
+ep 16 it  300/791 loss 8.402 acc 0.956 lr 0.0069 m 0.50 756 img/s ETA 21 min
+ep 16 it  400/791 loss 8.405 acc 0.956 lr 0.0066 m 0.50 710 img/s ETA 21 min
+ep 16 it  500/791 loss 8.412 acc 0.956 lr 0.0062 m 0.50 685 img/s ETA 22 min
+ep 16 it  600/791 loss 8.420 acc 0.956 lr 0.0059 m 0.50 672 img/s ETA 21 min
+ep 16 it  700/791 loss 8.424 acc 0.955 lr 0.0056 m 0.50 660 img/s ETA 21 min
+== epoch 16: loss 8.434 train_acc 0.956 LFW acc 98.77% AUC 0.9990 TAR@FAR1e-3 94.9% (5.7 min)
+ep 17 it    0/791 loss 7.033 acc 0.953 lr 0.0053 m 0.50 359 img/s ETA 38 min
+ep 17 it  100/791 loss 7.503 acc 0.961 lr 0.0050 m 0.50 845 img/s ETA 15 min
+ep 17 it  200/791 loss 7.510 acc 0.960 lr 0.0046 m 0.50 912 img/s ETA 14 min
+ep 17 it  300/791 loss 7.501 acc 0.961 lr 0.0043 m 0.50 821 img/s ETA 15 min
+ep 17 it  400/791 loss 7.542 acc 0.960 lr 0.0041 m 0.50 748 img/s ETA 16 min
+ep 17 it  500/791 loss 7.557 acc 0.960 lr 0.0038 m 0.50 709 img/s ETA 16 min
+ep 17 it  600/791 loss 7.578 acc 0.960 lr 0.0035 m 0.50 688 img/s ETA 16 min
+ep 17 it  700/791 loss 7.571 acc 0.960 lr 0.0032 m 0.50 672 img/s ETA 16 min
+== epoch 17: loss 7.558 train_acc 0.960 LFW acc 98.75% AUC 0.9991 TAR@FAR1e-3 96.1% (5.6 min)
+ep 18 it    0/791 loss 5.741 acc 0.973 lr 0.0030 m 0.50 414 img/s ETA 24 min
+ep 18 it  100/791 loss 6.954 acc 0.963 lr 0.0028 m 0.50 589 img/s ETA 16 min
+ep 18 it  200/791 loss 6.911 acc 0.964 lr 0.0025 m 0.50 743 img/s ETA 12 min
+ep 18 it  300/791 loss 6.854 acc 0.964 lr 0.0023 m 0.50 831 img/s ETA 11 min
+ep 18 it  400/791 loss 6.855 acc 0.964 lr 0.0021 m 0.50 775 img/s ETA 11 min
+ep 18 it  500/791 loss 6.853 acc 0.964 lr 0.0019 m 0.50 728 img/s ETA 11 min
+ep 18 it  600/791 loss 6.843 acc 0.963 lr 0.0017 m 0.50 702 img/s ETA 11 min
+ep 18 it  700/791 loss 6.847 acc 0.963 lr 0.0015 m 0.50 685 img/s ETA 10 min
+== epoch 18: loss 6.833 train_acc 0.964 LFW acc 98.82% AUC 0.9989 TAR@FAR1e-3 96.1% (5.5 min)
+ep 19 it    0/791 loss 7.242 acc 0.941 lr 0.0014 m 0.50 397 img/s ETA 17 min
+ep 19 it  100/791 loss 6.367 acc 0.967 lr 0.0012 m 0.50 602 img/s ETA 10 min
+ep 19 it  200/791 loss 6.415 acc 0.966 lr 0.0010 m 0.50 605 img/s ETA 10 min
+ep 19 it  300/791 loss 6.386 acc 0.966 lr 0.0009 m 0.50 708 img/s ETA 8 min
+ep 19 it  400/791 loss 6.391 acc 0.966 lr 0.0008 m 0.50 776 img/s ETA 6 min
+ep 19 it  500/791 loss 6.416 acc 0.965 lr 0.0006 m 0.50 756 img/s ETA 6 min
+ep 19 it  600/791 loss 6.416 acc 0.966 lr 0.0005 m 0.50 723 img/s ETA 6 min
+ep 19 it  700/791 loss 6.414 acc 0.965 lr 0.0004 m 0.50 701 img/s ETA 5 min
+== epoch 19: loss 6.405 train_acc 0.965 LFW acc 98.73% AUC 0.9990 TAR@FAR1e-3 95.3% (5.4 min)
+ep 20 it    0/791 loss 6.664 acc 0.953 lr 0.0003 m 0.50 358 img/s ETA 9 min
+ep 20 it  100/791 loss 6.375 acc 0.963 lr 0.0003 m 0.50 593 img/s ETA 5 min
+ep 20 it  200/791 loss 6.269 acc 0.966 lr 0.0002 m 0.50 596 img/s ETA 4 min
+ep 20 it  300/791 loss 6.250 acc 0.966 lr 0.0001 m 0.50 599 img/s ETA 3 min
+ep 20 it  400/791 loss 6.224 acc 0.966 lr 0.0001 m 0.50 664 img/s ETA 3 min
+ep 20 it  500/791 loss 6.216 acc 0.966 lr 0.0000 m 0.50 721 img/s ETA 2 min
+ep 20 it  600/791 loss 6.207 acc 0.966 lr 0.0000 m 0.50 721 img/s ETA 1 min
+ep 20 it  700/791 loss 6.201 acc 0.966 lr 0.0000 m 0.50 697 img/s ETA 1 min
+== epoch 20: loss 6.201 train_acc 0.966 LFW acc 98.77% AUC 0.9990 TAR@FAR1e-3 95.2% (5.4 min)
+/kaggle/working/train.py:122: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, dummy, path, dynamo=False, **kw)
+ONNX check: max|diff|=5.74e-07  min cosine=1.000000
+done in 114.0 min

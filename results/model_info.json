@@ -1,0 +1,57 @@
+{
+  "model_file": "face_recognition_r50_arcface_celeba.onnx",
+  "architecture": "ResNet-50 (ImageNet init) + BN-Dropout-FC-BN, 512-d embedding",
+  "loss": "ArcFace (s=64, m=0.5)",
+  "train_dataset": "CelebA (identity labels), aligned 112x112",
+  "test_dataset": "LFW, 6000 pairs, 10-fold",
+  "input": "1x3x112x112 float32, BGR, raw 0..255, aligned with ArcFace 5-point template",
+  "preprocess_face": true,
+  "flip_test": true,
+  "epochs": 20,
+  "lfw_accuracy": 0.9824999999999999,
+  "lfw_accuracy_std": 0.005489889697333505,
+  "lfw_auc": 0.9986752222222223,
+  "tar_at_far_1e-2": 0.9783333333333334,
+  "tar_at_far_1e-3": 0.9546666666666667,
+  "thresholds": {
+    "far_1e-3": 0.39776013953781125,
+    "far_1e-2": 0.3288218246231079,
+    "best_accuracy": 0.314749999999972,
+    "open_set_eer": 0.5025000000000001,
+    "open_set_far_0.01": 0.5375
+  },
+  "recommended_threshold": 0.5375,
+  "threshold_note": "Chosen on LFW by simulating a door with 100 enrolled people: lowest threshold with <= 1% strangers accepted per frame (tools/calibrate_threshold.py).",
+  "open_set_calibration": {
+    "target_far_per_frame": 0.01,
+    "enrol_images_per_person": 3,
+    "trials": 10,
+    "threshold": 0.5375,
+    "previous_threshold_lfw_pairs": 0.39776013953781125,
+    "rank1_identification_100": 0.9959333062220415,
+    "gallery_5": {
+      "far": 0.0002,
+      "frr": 0.015873015873015928,
+      "far_at_previous": 0.01545,
+      "frr_at_previous": 0.0012210012210012167,
+      "genuine_attempts": 819,
+      "impostor_attempts": 20000
+    },
+    "gallery_20": {
+      "far": 0.0014,
+      "frr": 0.02564102564102566,
+      "far_at_previous": 0.0642,
+      "frr_at_previous": 0.005641025641025643,
+      "genuine_attempts": 1950,
+      "impostor_attempts": 20000
+    },
+    "gallery_100": {
+      "far": 0.00955,
+      "frr": 0.03510912294970858,
+      "far_at_previous": 0.2383,
+      "frr_at_previous": 0.006642266503998906,
+      "genuine_attempts": 7377,
+      "impostor_attempts": 20000
+    }
+  }
+}

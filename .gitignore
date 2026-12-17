@@ -1,0 +1,4 @@
+data/users/
+logs/
+**/__pycache__/
+*.py[cod]

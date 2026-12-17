@@ -1,0 +1,79 @@
+{
+  "detection_rate": {
+    "clean": {
+      "none": 1.0,
+      "lighting_only": 1.0,
+      "denoise_and_lighting": 1.0
+    },
+    "low_light": {
+      "none": 1.0,
+      "lighting_only": 0.9866666666666667,
+      "denoise_and_lighting": 0.9866666666666667
+    },
+    "over_exposed": {
+      "none": 0.9666666666666667,
+      "lighting_only": 0.95,
+      "denoise_and_lighting": 0.95
+    },
+    "side_light": {
+      "none": 1.0,
+      "lighting_only": 1.0,
+      "denoise_and_lighting": 1.0
+    },
+    "gaussian_noise": {
+      "none": 0.98,
+      "lighting_only": 0.9766666666666667,
+      "denoise_and_lighting": 1.0
+    },
+    "salt_pepper": {
+      "none": 0.7433333333333333,
+      "lighting_only": 0.5166666666666667,
+      "denoise_and_lighting": 1.0
+    },
+    "low_light_noise": {
+      "none": 0.9666666666666667,
+      "lighting_only": 0.5,
+      "denoise_and_lighting": 0.98
+    }
+  },
+  "access": {
+    "threshold": 0.5375,
+    "genuine_clean": {
+      "granted": 0.9622641509433962,
+      "refused": 0.03773584905660377,
+      "wrong_person": 0.0,
+      "no_face": 0.0,
+      "photos": 106
+    },
+    "genuine_low_light_noise": {
+      "granted": 0.8207547169811321,
+      "refused": 0.10377358490566038,
+      "wrong_person": 0.0,
+      "no_face": 0.07547169811320754,
+      "photos": 106
+    },
+    "strangers": {
+      "faces": 300,
+      "accepted": 0,
+      "max_score": 0.410754919052124,
+      "median_score": 0.13633105158805847
+    },
+    "live_loop": {
+      "events": [
+        [
+          "GRANTED",
+          "Tony Blair"
+        ],
+        [
+          "DENIED",
+          "UNKNOWN"
+        ],
+        [
+          "GRANTED",
+          "Serena Williams"
+        ]
+      ],
+      "ms_per_frame": 29.325231111660184
+    }
+  }
+}

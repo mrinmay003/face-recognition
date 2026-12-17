@@ -1,0 +1,20 @@
+{
+  "id": "abhra0/face-recognition-access-control-training",
+  "title": "Face Recognition Access Control Training",
+  "code_file": "face-recognition-access-control-training.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "jessicali9530/celeba-dataset",
+    "kymo9890/identity-celeba",
+    "jessicali9530/lfw-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}
